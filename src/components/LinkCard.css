@@ -1,0 +1,110 @@
+.link-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 12px;
+    color: var(--text-color);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+}
+
+/* Standard Link Style */
+.link-card.standard {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+}
+
+.link-card.standard:hover {
+    background: #ffffff;
+    color: #000000;
+    transform: translateY(-2px);
+    border-color: #ffffff;
+}
+
+.link-card.standard:hover .link-label {
+    color: #ff00cc;
+}
+
+.link-card.standard .link-arrow {
+    opacity: 0.5;
+}
+
+.link-card.standard:hover .link-arrow {
+    opacity: 1;
+    color: #000000;
+}
+
+/* Main CTA Style */
+.link-card.main-cta {
+    background: linear-gradient(90deg, #ff00cc, #333399);
+    border: none;
+    padding: 1.5rem;
+    justify-content: center;
+    text-align: center;
+    animation: pulse-glow 2s infinite;
+    margin-bottom: 0.5rem;
+    /* Tighter spacing for social proof */
+}
+
+.link-card.main-cta .link-content {
+    align-items: center;
+}
+
+.link-card.main-cta .link-title {
+    font-size: 1.2rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.link-card.main-cta:hover {
+    transform: scale(1.02);
+    filter: brightness(1.1);
+}
+
+.link-icon {
+    margin-right: 1rem;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.link-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.link-title {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.link-label {
+    font-size: 0.75rem;
+    color: #ff00cc;
+    margin-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+@keyframes pulse-glow {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 0, 204, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 15px rgba(255, 0, 204, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 0, 204, 0);
+    }
+}
